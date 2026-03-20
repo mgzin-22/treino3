@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluxy</title>
+
+    <link rel="icon" type="image/x-icon" href="favicon/favicon_io/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon_io/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/favicon_io/apple-touch-icon.png">
+    <link rel="manifest" href="favicon/favicon_io/site.webmanifest">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <meta name="theme-color" content="#3498db">
+
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <div class="bg-shape shape1"></div>
+    <div class="bg-shape shape2"></div>
+    <div class="bg-shape shape3"></div>
+
+    <main class="container">
+        <section class="auth-card">
+            <div class="logo-container">
+                <img src="img/logo.png" alt="Logo da Fluxy" class="logo">
+            </div>
+
+            <div class="slider-viewport">
+                <div class="forms-wrapper" id="formsWrapper">
+
+                    <!-- LOGIN -->
+                    <div class="form-panel">
+                        <h1>Login</h1>
+                        <p class="subtitulo">Entre para continuar seu fluxo</p>
+
+                        <form id="formLogin" class="form-auth">
+                            <div class="input-group">
+                                <i class="fa-solid fa-envelope"></i>
+                                <input type="email" id="loginEmail" placeholder="E-mail">
+                            </div>
+
+                            <div class="input-group">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="password" id="loginSenha" placeholder="Senha">
+                                <button type="button" class="toggle-senha" data-target="loginSenha" aria-label="Mostrar senha">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                            </div>
+
+                            <p class="mensagem" id="mensagemLogin"></p>
+
+                            <button type="submit" class="btn-principal" id="btnLogin">Entrar</button>
+                        </form>
+
+                        <p class="troca-texto">
+                            Não tem conta?
+                            <button type="button" class="link-troca" id="irCadastro">Cadastre-se</button>
+                        </p>
+
+                        <p class="recuperar">
+                            Esqueceu sua senha?
+                            <a href="#">Clique aqui!</a>
+                        </p>
+                    </div>
+
+                    <!-- CADASTRO -->
+                    <div class="form-panel">
+                        <h1>Cadastro</h1>
+                        <p class="subtitulo">Crie sua conta e organize seu fluxo</p>
+
+                        <form id="formCadastro" class="form-auth">
+                            <div class="input-group">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" id="cadNome" placeholder="Nome completo">
+                            </div>
+
+                            <div class="input-group">
+                                <i class="fa-solid fa-id-card"></i>
+                                <input type="text" id="cadCpf" placeholder="CPF" maxlength="14">
+                            </div>
+
+                            <div class="input-group">
+                                <i class="fa-solid fa-envelope"></i>
+                                <input type="email" id="cadEmail" placeholder="E-mail">
+                            </div>
+
+                            <div class="input-group">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="password" id="cadSenha" placeholder="Senha">
+                                <button type="button" class="toggle-senha" data-target="cadSenha" aria-label="Mostrar senha">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                            </div>
+
+                            <div class="input-group">
+                                <i class="fa-solid fa-shield-heart"></i>
+                                <input type="password" id="cadConfirmarSenha" placeholder="Confirmar senha">
+                                <button type="button" class="toggle-senha" data-target="cadConfirmarSenha" aria-label="Mostrar senha">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                            </div>
+
+                            <p class="mensagem" id="mensagemCadastro"></p>
+
+                            <button type="submit" class="btn-principal" id="btnCadastro">Criar conta</button>
+                        </form>
+
+                        <p class="troca-texto">
+                            Já tem conta?
+                            <button type="button" class="link-troca" id="irLogin">Entrar</button>
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="js/script.js"></script>
+</body>
+</html>
